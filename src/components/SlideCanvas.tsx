@@ -105,7 +105,7 @@ export const SlideCanvas: React.FC<SlideCanvasProps> = ({ slide, isFullscreen = 
           <div className="lg:col-span-7 flex flex-col justify-between space-y-6">
             <div>
               <div className="flex flex-wrap items-center gap-2 text-xs font-mono text-amber-400">
-                <span>01. SOUTENANCE MASTER 1</span>
+                <span>MASTER 1</span>
                 <span aria-hidden="true">·</span>
                 <span>GÉODYNAMIQUE DE LA LITHOSPHÈRE</span>
                 <span aria-hidden="true">·</span>
@@ -146,10 +146,6 @@ export const SlideCanvas: React.FC<SlideCanvasProps> = ({ slide, isFullscreen = 
               <div>
                 <p className="text-xs font-mono text-amber-400">PRÉSENTATEUR</p>
                 <p className="text-base font-semibold text-white">ABBACHE Massinissa</p>
-              </div>
-              <div className="text-right font-mono text-xs text-slate-400">
-                <p>10 Diapositives · 10–12 min</p>
-                <p className="text-slate-300">n = 1 052 analyses validées</p>
               </div>
             </div>
           </div>
