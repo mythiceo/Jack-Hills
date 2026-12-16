@@ -1,0 +1,8 @@
+{
+  "name": "Zircon 4,0 Ga — Soutenance Master 1",
+  "description": "Présentation interactive et fiche de révision pour la soutenance Master 1 Géodynamique de la Lithosphère sur Gamaleldien et al. (2024), Nature Geoscience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
